@@ -12,37 +12,74 @@ To sketch the given drawing with dimensions using fusion 360 tool.
   4. 2.5 Mbps or faster download; 500 Kbps or faster upload 
   
 ## PROCEDURE
+1. Open the autodesk fusion software and create a new drawing.
+   
+<img width="450" height="732" alt="Screenshot (35)" src="https://github.com/user-attachments/assets/ad5a7ace-8eb5-4abd-bc9a-f1d0d13598e0" />
 
-1.	Open new file and then select sketch icon.
-2.	Select the plane for sketching. 
-3.	Use sketching features (line, circle, arc, rectangle, polygon, etc.,) to draw the given sketch
+2. Draw the vertical and horizontal centre lines using the Line tool to establish the centre axes
+of the given sketch.
 
-![image](https://user-images.githubusercontent.com/113594316/198206497-ca83d495-119b-45cd-b43d-8ca3ea7e9544.png)
+3. Draw the top circular portion: Using the Circle tool, draw two concentric circles with an
+outer diameter of 32 mm and an inner diameter of 20 mm.
 
-4.	Use sketch modifying features (cut, trim, mirror, move, etc.,) to edit the sketch.
+<img width="314" height="607" alt="Screenshot (36)" src="https://github.com/user-attachments/assets/653d37d8-09d7-4798-be9c-cb57ea7eda84" />
 
-![image](https://user-images.githubusercontent.com/113594316/198206562-68463016-3f32-4a87-aa5b-7a17dd023b31.png)
+4. Draw the bottom circular portion: Draw two concentric circles with an outer diameter of 20
+mm and an inner diameter of 10 mm. Position the centre on the vertical centre line, 24 mm
+below the horizontal centre line.
 
-5.	Use inspect feature to measure the dimensions of sketch.
+5. Draw the two side circular portions: Draw circles with an outer radius of R10 mm and an
+inner radius of R7 mm at the left and right ends, as indicated in the sketch. Position their
+centres 47 mm to the left and right of the vertical centre line, respectively.
 
-![image](https://user-images.githubusercontent.com/113594316/198206621-6348e8a3-4bbd-4a1f-96d3-db16fbf933d9.png)
+<img width="412" height="244" alt="Screenshot (37)" src="https://github.com/user-attachments/assets/8244715b-40fe-4231-88f2-c9dd54d69d56" />
 
-6.	After finishing the sketch use finish sketch option to finalize the sketch.
+6. Draw the central cut-out: Construct the central profile with a nominal diameter of 40 mm.
+Use the Circle and Arc tools to form the curved cut-out portions and apply a corner radius of
+R6 mm as indicated.
 
-![image](https://user-images.githubusercontent.com/113594316/198206639-31c4bdb5-b13e-4106-bcf5-125c294aa03e.png)
+7. Draw the outer profile: Use the Line, Circle and Arc tools to connect the top, bottom and
+side portions. Maintain symmetry about the vertical centre line.
 
-7.	After finishing the sketch switch to drawing mode to plot the sketch in ISO standard.
-
-![image](https://user-images.githubusercontent.com/113594316/198206697-2e3ead2b-7d1e-436e-bc36-aa2e73c1e78e.png)
-
-![image](https://user-images.githubusercontent.com/113594316/198206721-8ad45462-2675-4be2-964f-621c8fc4490e.png)
-
-
-## SKETCHS
-![image](https://user-images.githubusercontent.com/113594316/198208087-87ed794e-5f1c-4583-82e0-f29699dfc305.png)
-
-## OUTPUT
+8. Create the upper curved portions: Draw the two large side curves with a radius of R64 mm
+on both sides of the upper portion, following the given sketch.
 
 
-## RESULT
-Thus the given sketch is drawn and drafted using fusion 360 tool.
+<img width="545" height="692" alt="Screenshot (56)" src="https://github.com/user-attachments/assets/259a0a3d-2135-4f4c-bd80-a99c24fd6a26" />
+
+9. Create the side connecting curves: Use arcs with a radius of R20 mm to connect the main
+body to the side circular portions.
+
+10. Create the lower connecting curves: Use arcs with radii of R20 mm and R10 mm to connect
+the lower body to the bottom and side circular portions, according to the sketch.
+
+11. Apply the overall dimensions: Set the vertical distance from the top hole centre to the
+central horizontal reference line to 65 mm. The side-hole centres are 26 mm below the
+central horizontal reference line, and the bottom-hole centre is 24 mm below the side-hole
+centre level.
+
+12. Apply the horizontal dimensions: Position the left and right side-hole centres 47 mm from
+the vertical centre line on each side.
+
+13. Apply the remaining dimensions: Add the specified dimensions 66 mm, 40 mm, 32 mm, 20
+mm, 10 mm, R64 mm, R20 mm, R10 mm, R7 mm and R6 mm, wherever indicated in the
+drawing.
+
+14. Trim the unwanted portions: Use the Trim tool to remove extra parts of circles and arcs.
+Ensure that all the curves join smoothly and that the profile matches the given sketch.
+
+15. Check and save the drawing: Verify the dimensions, alignment, symmetry and circular
+holes. Save the completed drawing and prepare the final output.
+
+
+##SKETCHES:
+
+<img width="606" height="697" alt="Screenshot (57)" src="https://github.com/user-attachments/assets/a155a92c-550e-4358-b601-c0c99f06f715" />
+
+##OUTPUT:
+
+<img width="834" height="601" alt="Screenshot (58)" src="https://github.com/user-attachments/assets/188b85fb-15c2-40bf-a84f-23bcc7f5a22b" />
+
+##RESULT:
+
+Thus,the given sketches drawn and drafted using fusion 360 tool.
