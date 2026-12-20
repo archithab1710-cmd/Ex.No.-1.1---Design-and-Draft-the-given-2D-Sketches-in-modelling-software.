@@ -72,14 +72,14 @@ Ensure that all the curves join smoothly and that the profile matches the given 
 holes. Save the completed drawing and prepare the final output.
 
 
-##SKETCHES:
+## SKETCHES:
 
 <img width="606" height="697" alt="Screenshot (57)" src="https://github.com/user-attachments/assets/a155a92c-550e-4358-b601-c0c99f06f715" />
 
-##OUTPUT:
+## OUTPUT:
 
 <img width="834" height="601" alt="Screenshot (58)" src="https://github.com/user-attachments/assets/188b85fb-15c2-40bf-a84f-23bcc7f5a22b" />
 
-##RESULT:
+## RESULT:
 
 Thus,the given sketches drawn and drafted using fusion 360 tool.
